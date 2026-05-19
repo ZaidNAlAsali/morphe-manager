@@ -138,9 +138,13 @@
     <string name="expert_mode_search">Yamaqları axtar</string>
     <string name="expert_mode_proceed">Yamaqlamağa davam et</string>
     <string name="expert_mode_disable_all">Hamısını qapat</string>
+    <string name="expert_mode_disable_all_done">Bütün yamaqlar qapadılıb</string>
     <string name="expert_mode_enable_all">Hamısını aktivləşdir</string>
+    <string name="expert_mode_enable_all_done">Bütün yamaqlar işləkdir</string>
     <string name="expert_mode_reset_to_default">Tövsiyə olunan yamaqları aktivləşdir</string>
+    <string name="expert_mode_reset_to_default_done">Tövsiyə olunan yamaqlar tətbiq olundu</string>
     <string name="expert_mode_restore_saved">Saxlanılan seçimi bərpa et</string>
+    <string name="expert_mode_restore_saved_done">Saxlanılan seçim bərpa olundu</string>
     <string name="expert_mode_no_results">Yamaqlar tapılmadı</string>
     <string name="expert_mode_universal_patches">Ümumi yamaqlar</string>
     <string name="expert_mode_new_patches">Yeni</string>
@@ -695,6 +699,8 @@ morphe_header_custom_light.png morphe_header_custom_dark.png
     <string name="disabled">Qapalıdı</string>
     <string name="selected">Seçildi</string>
     <string name="not_selected">Seçilməyib</string>
+    <string name="select_all">Hamısını seç</string>
+    <string name="deselect_all">Hamısın seçməyin</string>
     <string name="rename">Təkrar adlandır</string>
     <string name="import_">İdxal et</string>
     <string name="export">Köçür</string>

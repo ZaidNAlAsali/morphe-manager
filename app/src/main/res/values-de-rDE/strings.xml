@@ -144,7 +144,7 @@
     <string name="expert_mode_reset_to_default">Empfohlene Patches aktivieren</string>
     <string name="expert_mode_reset_to_default_done">Empfohlene Patches angewendet</string>
     <string name="expert_mode_restore_saved">Gespeicherte Auswahl wiederherstellen</string>
-    <string name="expert_mode_restore_saved_done">Wiederhergestellte Auswahl gespeichert</string>
+    <string name="expert_mode_restore_saved_done">Gespeicherte Auswahl wiederhergestellt</string>
     <string name="expert_mode_no_results">Keine Patches gefunden</string>
     <string name="expert_mode_universal_patches">Universelle Patches</string>
     <string name="expert_mode_new_patches">Neu</string>
@@ -270,11 +270,11 @@ Für optimale Ergebnisse empfiehlt diese App eine &lt;b&gt;vollständige APK&lt;
     <string name="patcher_unknown_error">Ein unbekannter Fehler ist aufgetreten</string>
     <string name="patcher_conflict_title">Paketkonflikt</string>
     <string name="patcher_conflict_subtitle">Du musst die vorhandene Version deinstallieren</string>
-    <string name="patcher_conflict_hint">Die gepatchte App verwendet ein anderes Zertifikat als die installierte Version. Die Deinstallation löscht alle App-Daten.</string>
+    <string name="patcher_conflict_hint">Die gepatchte App verwendet ein anderes Zertifikat als die installierte Version. Die Deinstallation löscht alle App-Daten</string>
     <string name="patcher_installed_conflict_title">Deinstallation erforderlich</string>
     <string name="patcher_installed_conflict_body">"Morphe signiert gepatchte Apps mit seinem eigenen Zertifikat, das sich vom Original unterscheidet. Android erfordert, dass die vorhandene Version entfernt wird, bevor die gepatchte App installiert werden kann.
 
-Durch die Deinstallation werden alle App-Daten dauerhaft gelöscht."</string>
+Durch die Deinstallation werden alle App-Daten dauerhaft gelöscht"</string>
     <string name="patcher_install_error_title">Installationsfehler</string>
     <string name="patcher_install_error_subtitle">Versuchen Sie die App zu deinstallieren und erneut zu installieren</string>
     <string name="patcher_ready_to_install_subtitle">Drücken Sie die Schaltfläche unten zum Installieren</string>
@@ -301,8 +301,8 @@ Durch die Deinstallation werden alle App-Daten dauerhaft gelöscht."</string>
     <string name="patcher_step_write_patched">Gepatchte APK-Datei wird geschrieben</string>
     <string name="patcher_step_sign_apk">Gepatchte APK-Datei wird signiert</string>
     <!-- Battery optimization pre-flight dialog -->
-    <string name="battery_optimization_dialog_title">Schutz vor Hintergrund-Patching</string>
-    <string name="battery_optimization_dialog_description">Auf einigen Geräten wird das Patchen beendet, wenn die App minimiert wird. Erlaube Morphe, ohne Batteriebeschränkungen zu laufen, um sicherzustellen, dass das Patchen zuverlässig abgeschlossen wird.</string>
+    <string name="battery_optimization_dialog_title">Schutz für Hintergrund-Patching</string>
+    <string name="battery_optimization_dialog_description">Auf einigen Geräten wird das Patchen beendet, wenn die App minimiert wird. Erlauben Sie Morphe ohne Batteriebeschränkungen zu laufen, um sicherzustellen, dass das Patchen zuverlässig abgeschlossen wird</string>
     <string name="battery_optimization_not_now">Nicht jetzt</string>
     <!-- Patcher Screen - Patcher Worker -->
     <string name="patcher_notification_title">Patchen läuft…</string>
@@ -700,7 +700,7 @@ Die Bildgrößen müssen wie folgt sein:
     <string name="disabled">Deaktiviert</string>
     <string name="selected">Ausgewählt</string>
     <string name="not_selected">Nicht ausgewählt</string>
-    <string name="select_all">Alles auswählen</string>
+    <string name="select_all">Alle auswählen</string>
     <string name="deselect_all">Alles abwählen</string>
     <string name="rename">Umbenennen</string>
     <string name="import_">Importieren</string>
